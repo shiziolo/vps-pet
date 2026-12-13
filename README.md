@@ -8,6 +8,8 @@
 **养在 Linux 终端里的赛博电子宠物！** 实时感知你的 VPS 算力、内存与网络呼吸，用动态表情和中文语录汇报服务器健康状态。
 
 ## ✨ 核心特性
+<img width="669" height="278" alt="vps-pet" src="https://github.com/user-attachments/assets/9983cd00-a928-45dc-bd00-008197ee105e" />
+
 
 - **零依赖单文件**：仅使用 Python 3 原生标准库，不污染系统环境，1 秒启动。
 - **状态驱动情绪**：
