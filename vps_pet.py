@@ -338,5 +338,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-EOF
-chmod +x vps_pet.py && python3 vps_pet.py
