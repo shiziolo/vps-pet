@@ -22,4 +22,4 @@
 ### 1. 直接运行（实时动态模式）
 
 ```bash
-curl -fsSL [https://raw.githubusercontent.com/shiziolo/vps-pet/main/vps_pet.py](https://raw.githubusercontent.com/shiziolo/vps-pet/main/vps_pet.py) -o vps_pet.py && python3 vps_pet.py
+curl -fsSL "https://raw.githubusercontent.com/shiziolo/vps-pet/main/vps_pet.py" -o vps_pet.py && python3 vps_pet.py
